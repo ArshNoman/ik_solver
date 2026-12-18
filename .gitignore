@@ -1,0 +1,12 @@
+# ROS 2 workspace output
+/ik_ws/build/
+/ik_ws/install/
+/ik_ws/log/
+
+# Python caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# macOS metadata
+.DS_Store

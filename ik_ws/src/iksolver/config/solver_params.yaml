@@ -1,0 +1,22 @@
+solver:
+  ros__parameters:
+    US_PER_DEGREE: 11.1
+
+    SERVO1_RESET_DUTY: 770
+    SERVO1_CLOSED_DUTY: 1470
+    SERVO1_OPEN_DUTY: 600
+
+    # SERVO2_RESET_DUTY = 2560
+
+    SERVO3_RESET_DUTY: 2500
+
+    SERVO4_RESET_DUTY: 1595
+
+    SERVO5_RESET_DUTY: 500
+
+    SERVO6_RESET_DUTY: 500
+
+    # Millimeters, from learm.urdf.xacro: elbow 0.105, wrist_flex 0.090, wrist_roll 0.060.
+    L1: 105
+    L2: 90
+    L3: 60

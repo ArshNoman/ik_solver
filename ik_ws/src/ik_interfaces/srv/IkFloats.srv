@@ -1,0 +1,13 @@
+# IkFloats.srv
+
+# Request
+float64 x
+float64 y
+float64 z
+float64 phi
+---
+# Response
+float64[] joint_angles
+ServoPulses servo_us
+bool success
+string msg
